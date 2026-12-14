@@ -1,5 +1,18 @@
 # Multi-Agent RAG System (Azure ML + SharePoint)
 
+Multi-agent search across SharePoint and Azure ML datasets, with a Streamlit interface.
+
+[Explore the sample walkthrough ↗](https://shourya251206.github.io/Shourya251206/#rag)
+
+![Illustrative example using sample data](https://raw.githubusercontent.com/Shourya251206/Shourya251206/main/rag.gif)
+
+```mermaid
+flowchart LR
+    Question --> Sources[SharePoint and Fabric] --> Answer
+```
+
+
+
 ## Overview
 This project implements a multi-agent Retrieval-Augmented Generation (RAG) system that integrates with Azure ML (Fabric datasets) and SharePoint for enterprise knowledge retrieval, using Streamlit for the user interface.
 
